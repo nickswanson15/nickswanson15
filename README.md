@@ -1,8 +1,16 @@
 # Nick Swanson
 
-I’m a software engineer at Amazon in the San Francisco Bay Area and a computer science master’s student at the University of Southern California. I studied computer science at the University of Oregon, where I wrote my honors thesis on REST and GraphQL.
+I’m a software engineer on Amazon’s Payment Risk team in the San Francisco Bay Area. I build systems that use machine learning to assess orders and account activity for fraud and protect customers.
 
-[LinkedIn](https://www.linkedin.com/in/nickswanson15) · [Personal site](https://nickswanson15.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Kpx1zbUAAAAJ) · [DEV](https://dev.to/nickswanson15)
+I’m pursuing a master’s in computer science at the University of Southern California. I earned my bachelor’s at the University of Oregon, where I studied REST and GraphQL.
+
+[LinkedIn](https://www.linkedin.com/in/nickswanson15) · [Personal site](https://nickswanson15.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Kpx1zbUAAAAJ) · [ORCID](https://orcid.org/0009-0004-3954-5910) · [DEV](https://dev.to/nickswanson15)
+
+## Engineering projects
+
+- **[Multithreaded packet driver](https://github.com/nickswanson15/MultithreadedPacketDriver)** — How a C driver handles a burst of packets with a fixed supply of buffers and two POSIX worker threads.
+- **[YouTube to Spotify](https://github.com/nickswanson15/YoutubeToSpotifyAutomation)** — A Python prototype that matches videos to recordings using titles and uploader names.
+- **[Nearest-neighbor classifier](https://github.com/nickswanson15/MachineLearningBankLoans)** — A review of how preprocessing and an off-by-one error affect the results of a classroom experiment.
 
 ## Interactive projects
 
