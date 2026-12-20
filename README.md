@@ -1,8 +1,8 @@
 # Nick Swanson
 
-I’m a software engineer on Amazon’s Payment Risk team in the San Francisco Bay Area. I build systems that use machine learning to assess orders and account activity for fraud and protect customers.
+Software Engineer at **Amazon**
 
-I’m pursuing a master’s in computer science at the University of Southern California. I earned my bachelor’s at the University of Oregon, where I studied REST and GraphQL.
+M.S. in Computer Science at **USC**
 
 [LinkedIn](https://www.linkedin.com/in/nickswanson15) · [Personal site](https://nickswanson15.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=Kpx1zbUAAAAJ) · [ORCID](https://orcid.org/0009-0004-3954-5910) · [DEV](https://dev.to/nickswanson15)
 
